@@ -269,7 +269,7 @@ See also
 
 ### Can't send / receive mails from Gmail
 
-It can be that Google blocks the requests because it estimates your application as unsafe. You may also receive an email from Google. To fix this go to https://www.google.com/settings/security/lesssecureapps and enable less secure apps.
+It can be that Google blocks the requests because it estimates your application as unsafe. You may also receive an email from Google. Gmail no longer accepts the account password from mail clients, so turn on 2-Step Verification and use an [app password](https://support.google.com/accounts/answer/185833) as the password in the mail configuration.
 
 ## License
 
